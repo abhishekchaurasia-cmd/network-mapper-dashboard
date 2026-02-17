@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///C:/Program Files (x86)/Nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.98 scan initiated Tue Feb  3 18:08:31 2026 as: nmap -sn -PE -PP -PM -&#45;min-rate=50 -T4 -oX &quot;C:\\Users\\HP\\Downloads\\network mapper\\backend\\scan_output\\icmp_scan_20260203_180831.xml&quot; 192.168.1.0/24 -->
+<nmaprun scanner="nmap" args="nmap -sn -PE -PP -PM -&#45;min-rate=50 -T4 -oX &quot;C:\\Users\\HP\\Downloads\\network mapper\\backend\\scan_output\\icmp_scan_20260203_180831.xml&quot; 192.168.1.0/24" start="1770122311" startstr="Tue Feb  3 18:08:31 2026" version="7.98" xmloutputversion="1.05">
+<verbose level="0"/>
+<debugging level="0"/>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.1" addrtype="ipv4"/>
+<address addr="6C:22:F7:E9:22:C3" addrtype="mac" vendor="Nokia Shanghai Bell"/>
+<hostnames>
+<hostname name="dsldevice.lan" type="PTR"/>
+</hostnames>
+<times srtt="20000" rttvar="20000" to="100000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.2" addrtype="ipv4"/>
+<address addr="A6:CC:8A:5F:61:90" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="53000" rttvar="53000" to="265000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.4" addrtype="ipv4"/>
+<address addr="96:DF:D7:7F:6C:B7" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="51000" rttvar="51000" to="255000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.5" addrtype="ipv4"/>
+<address addr="CE:EA:0D:1B:43:20" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="50000" rttvar="50000" to="250000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.6" addrtype="ipv4"/>
+<address addr="96:30:AE:81:59:81" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="49000" rttvar="49000" to="245000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.7" addrtype="ipv4"/>
+<address addr="5C:35:48:D0:B7:65" addrtype="mac" vendor="Aditya Infotech"/>
+<hostnames>
+</hostnames>
+<times srtt="48000" rttvar="48000" to="240000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.8" addrtype="ipv4"/>
+<address addr="5C:35:48:C3:9B:9B" addrtype="mac" vendor="Aditya Infotech"/>
+<hostnames>
+</hostnames>
+<times srtt="47000" rttvar="47000" to="235000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.9" addrtype="ipv4"/>
+<address addr="5C:35:48:D0:B2:4D" addrtype="mac" vendor="Aditya Infotech"/>
+<hostnames>
+</hostnames>
+<times srtt="46000" rttvar="46000" to="230000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.10" addrtype="ipv4"/>
+<address addr="22:DE:E1:81:D1:85" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="74000" rttvar="74000" to="370000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.11" addrtype="ipv4"/>
+<address addr="5C:35:48:D0:B2:B6" addrtype="mac" vendor="Aditya Infotech"/>
+<hostnames>
+</hostnames>
+<times srtt="44000" rttvar="44000" to="220000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.12" addrtype="ipv4"/>
+<address addr="5C:35:48:CF:F7:69" addrtype="mac" vendor="Aditya Infotech"/>
+<hostnames>
+</hostnames>
+<times srtt="48000" rttvar="48000" to="240000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.13" addrtype="ipv4"/>
+<address addr="5C:35:48:D1:56:76" addrtype="mac" vendor="Aditya Infotech"/>
+<hostnames>
+</hostnames>
+<times srtt="20000" rttvar="20000" to="100000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.14" addrtype="ipv4"/>
+<address addr="5C:35:48:D4:9A:CD" addrtype="mac" vendor="Aditya Infotech"/>
+<hostnames>
+</hostnames>
+<times srtt="38000" rttvar="38000" to="190000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.15" addrtype="ipv4"/>
+<address addr="FE:C3:00:A8:A3:A2" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="37000" rttvar="37000" to="185000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.16" addrtype="ipv4"/>
+<address addr="1E:19:6E:5E:78:49" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="50000" rttvar="50000" to="250000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.17" addrtype="ipv4"/>
+<address addr="EE:6B:D6:70:71:48" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="101000" rttvar="101000" to="505000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.18" addrtype="ipv4"/>
+<address addr="B8:82:F2:7A:B3:25" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="83000" rttvar="83000" to="415000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.19" addrtype="ipv4"/>
+<address addr="26:3E:49:27:31:21" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="40000" rttvar="40000" to="200000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.20" addrtype="ipv4"/>
+<address addr="A8:41:F4:E0:16:71" addrtype="mac" vendor="AzureWave Technology"/>
+<hostnames>
+</hostnames>
+<times srtt="37750" rttvar="33000" to="169750"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.21" addrtype="ipv4"/>
+<address addr="38:8D:3D:13:58:CF" addrtype="mac" vendor="Wistron Neweb"/>
+<hostnames>
+</hostnames>
+<times srtt="67000" rttvar="67000" to="335000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.22" addrtype="ipv4"/>
+<address addr="DE:F4:95:A6:37:C0" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="75000" rttvar="75000" to="375000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.24" addrtype="ipv4"/>
+<address addr="2C:7B:A0:80:C8:DE" addrtype="mac" vendor="Intel Corporate"/>
+<hostnames>
+</hostnames>
+<times srtt="63000" rttvar="63000" to="315000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.25" addrtype="ipv4"/>
+<address addr="1E:72:99:5A:29:DF" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="62000" rttvar="62000" to="310000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.26" addrtype="ipv4"/>
+<address addr="E6:C5:FA:89:89:7D" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="60000" rttvar="60000" to="300000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.27" addrtype="ipv4"/>
+<address addr="EE:0A:6B:B2:75:A2" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="717000" rttvar="717000" to="1250000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.28" addrtype="ipv4"/>
+<address addr="5C:35:48:D2:D8:74" addrtype="mac" vendor="Aditya Infotech"/>
+<hostnames>
+</hostnames>
+<times srtt="58000" rttvar="58000" to="290000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.29" addrtype="ipv4"/>
+<address addr="46:29:45:96:C7:39" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="57000" rttvar="57000" to="285000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.30" addrtype="ipv4"/>
+<address addr="96:FD:51:56:43:7A" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="56000" rttvar="56000" to="280000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.31" addrtype="ipv4"/>
+<address addr="A2:64:E9:6A:CB:64" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="55000" rttvar="55000" to="275000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.33" addrtype="ipv4"/>
+<address addr="50:BB:B5:FC:D7:32" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="104000" rttvar="104000" to="520000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.35" addrtype="ipv4"/>
+<address addr="42:B1:0D:54:4E:2B" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="51000" rttvar="51000" to="255000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.36" addrtype="ipv4"/>
+<address addr="60:FF:9E:EE:5E:8A" addrtype="mac" vendor="AzureWave Technology"/>
+<hostnames>
+</hostnames>
+<times srtt="101000" rttvar="101000" to="505000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.38" addrtype="ipv4"/>
+<address addr="2A:A7:F7:10:9B:B1" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="319000" rttvar="319000" to="1250000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.40" addrtype="ipv4"/>
+<address addr="3A:3A:31:67:90:8C" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="235671" rttvar="209968" to="1075543"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.41" addrtype="ipv4"/>
+<address addr="E2:0C:27:B8:60:D1" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="135000" rttvar="135000" to="675000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.42" addrtype="ipv4"/>
+<address addr="46:5E:72:24:0F:8F" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="37000" rttvar="37000" to="185000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.43" addrtype="ipv4"/>
+<address addr="9E:C2:D5:EE:AD:12" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="36000" rttvar="36000" to="180000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.45" addrtype="ipv4"/>
+<address addr="B8:82:F2:7A:B3:BF" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="54000" rttvar="54000" to="270000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.46" addrtype="ipv4"/>
+<address addr="84:2F:57:39:29:F5" addrtype="mac" vendor="Apple"/>
+<hostnames>
+</hostnames>
+<times srtt="21000" rttvar="21000" to="105000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.47" addrtype="ipv4"/>
+<address addr="4E:D2:E9:EF:36:6B" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="105687" rttvar="93062" to="477935"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.48" addrtype="ipv4"/>
+<address addr="F2:54:3D:F2:E6:C2" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="588000" rttvar="588000" to="1250000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.50" addrtype="ipv4"/>
+<address addr="AE:D1:DF:1F:96:45" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="570000" rttvar="570000" to="1250000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.51" addrtype="ipv4"/>
+<address addr="8E:F7:77:80:3F:71" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="179420" rttvar="121384" to="664956"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.53" addrtype="ipv4"/>
+<address addr="46:FA:3F:29:86:BC" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="66000" rttvar="66000" to="330000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.1.54" addrtype="ipv4"/>
+<address addr="E6:46:7E:70:35:C0" addrtype="mac"/>
+<hostnames>
+</hostnames>
+<times srtt="65000" rttvar="65000" to="325000"/>
+</host>
+<host><status state="up" reason="localhost-response" reason_ttl="0"/>
+<address addr="192.168.1.3" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+</host>
+<runstats><finished time="1770122320" timestr="Tue Feb  3 18:08:40 2026" summary="Nmap done at Tue Feb  3 18:08:40 2026; 256 IP addresses (46 hosts up) scanned in 8.58 seconds" elapsed="8.58" exit="success"/><hosts up="46" down="210" total="256"/>
+</runstats>
+</nmaprun>

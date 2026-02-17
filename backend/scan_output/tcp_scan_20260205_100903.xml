@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///C:/Program Files (x86)/Nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.98 scan initiated Thu Feb  5 10:09:03 2026 as: nmap -sn -PS22,80,443,8080 -&#45;min-rate=50 -T4 -oX &quot;C:\\Users\\HP\\Downloads\\network mapper\\backend\\scan_output\\tcp_scan_20260205_100903.xml&quot; 192.168.1.0/24 -->
+<nmaprun scanner="nmap" args="nmap -sn -PS22,80,443,8080 -&#45;min-rate=50 -T4 -oX &quot;C:\\Users\\HP\\Downloads\\network mapper\\backend\\scan_output\\tcp_scan_20260205_100903.xml&quot; 192.168.1.0/24" start="1770266343" startstr="Thu Feb  5 10:09:03 2026" version="7.98" xmloutputversion="1.05">
+<verbose level="0"/>
+<debugging level="0"/>

@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: network-monitor-api
+    runtime: docker
+    envVars:
+      - key: PORT
+        value: 8000
+    plan: free
+    healthCheckPath: /health
